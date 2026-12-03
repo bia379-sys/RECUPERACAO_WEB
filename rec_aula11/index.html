@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aula 11 - Mídias e Responsividade</title>
+  <style>
+    picture img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    audio,
+    video,
+    iframe {
+      display: block;
+      max-width: 100%;
+    }
+
+    audio,
+    video {
+      width: 100%;
+      max-width: 600px;
+    }
+
+    video {
+      height: auto;
+    }
+
+    iframe {
+      width: 100%;
+      max-width: 560px;
+      height: auto;
+      aspect-ratio: 16 / 9;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Galeria Multimídia</h1>
+
+  <!-- Imagem Flexível -->
+  <h2>Imagem Responsiva</h2>
+<picture>
+    <!-- Imagem para telas pequenas (até 750px) -->
+  <source media="(max-width: 750px)" srcset="img/Tony stark.jpg" type="image/jpeg">
+
+  <!-- Imagem para telas médias (até 1050px) -->
+  <source media="(max-width: 1050px)" srcset="img/Tony stark.jpg" type="image/jpeg">
+
+  <!-- Imagem principal / grande (telas maiores) -->
+  <img src="img/Tony stark.jpg" alt="Descrição da imagem escolhida">
+
+</picture> 
+
+  <!-- Áudio Local -->
+  <h2>Áudio Local</h2>
+  <audio preload="metadata" controls>
+    <source src="audio/jarvis-147563.mp3" type="audio/mpeg">
+    <p>Seu navegador não suporta áudio.</p>
+  </audio>
+
+  <!-- Vídeo Local -->
+  <h2>Vídeo Local</h2>
+  <video width="600" poster="img/capa-video.jpg" controls preload="metadata">
+    <source src="video/apresentacao.mp4" type="video/mp4">
+    <p>Seu navegador não suporta vídeo.</p>
+  </video>
+
+  <!-- Vídeo Incorporado -->
+  <h2>Vídeo Incorporado</h2>
+  <iframe width="560" height="315" src="https://www.youtube.com/embed/CODIGO_DO_VIDEO" title="Vídeo do YouTube" allowfullscreen></iframe>
+
+</body>
+</html>
