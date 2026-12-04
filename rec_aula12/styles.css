@@ -1,0 +1,42 @@
+@charset "UTF-8";
+
+
+body {
+     background-color: #48835e;
+     font-family: Arial, sans-serif;
+     margin: 0;
+     padding: 0;
+    color: #ece6e6;}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+picture {
+  display: block;
+  max-width: 100%;
+}
+
+/* Título principal */
+h1 {
+  color: #ffee02;
+  font-size: 32px;
+}
+
+/* Subtítulos */
+h2 {
+  color: #f5c518;
+  font-size: 24px;
+}
+
+/* Links */
+a {
+  color: #f5c518;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
