@@ -1,16 +1,29 @@
 
 
 body {
-  background-color: darkgreen;
+  background-color: darkgreen; 
 }
+/* cor de fundo combinando com a cor principal do personagem */
 p {
   color: rgb(213, 218, 218);
 }
-
+/* Texto branco para destaque do fundo */
 h1, h2 {
   color: rgb(206, 173, 24);
 }
-
+/* Título amarelo para combinar com as cores do personagem e chamar a atenção  */
 a {
   color: gold;
 }
+/* Combinar com as outras escolhas e chamar a atenção */
+img {
+  width: 80%;
+  max-width: 600px;
+  height: auto;
+  display: block;
+  margin: 20px auto;
+  border: 3px solid rgb(32, 145, 9);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(51, 156, 56, 0.5);
+}
+/* Fazer uma borda na imagem e sombreamento */
