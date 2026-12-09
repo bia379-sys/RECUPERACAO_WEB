@@ -6,17 +6,20 @@ body {
   font-family: Arial, sans-serif;
   
 }  
+
 h1 { 
   color: #a81b22; 
   font-family: fantasy;
   font-size: xx-large;
 }
+
 h2 {
   color: #a81b22; 
   font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
   font-size: x-large;
   text-align: center;
 }
+
 h3 {
   color: #a81b22; 
   font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;

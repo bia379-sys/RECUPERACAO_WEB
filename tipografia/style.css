@@ -1,0 +1,23 @@
+h1 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 40px;
+    text-align: center;
+}
+/* Letras maiores pois são os títulos principais e introduzem ao assunto */
+h2 {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 25px;
+    text-align: center;
+}
+/* Introduzem o assunto */
+h3 {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 18px;
+    text-align: center;
+}
+/* Apresentam o parágrafo/texto */
+p {
+    color: blue;
+    text-align: center;
+}
+/* Tamanho padrão de texto */
