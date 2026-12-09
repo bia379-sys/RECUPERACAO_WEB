@@ -34,9 +34,13 @@ picture {
 
 img {
   display: block;
-  width: 100%;
+  width: 50%;
+  margin: auto;
   max-width: 100%;
   height: auto;
+  border-radius: 10%;
+  border-style: double;
+  border-color: #be1515;
 
 }
 nav {
@@ -68,6 +72,19 @@ ol {
     background-color: rgb(116, 6, 6);
     color: rgb(255, 241, 38);
 }
+.card,
+.card-header,
+.card-body,
+.card-text,
+.lista-cartao,
+.cartaofotos {
+  text-align: left;
+}
+.card ul,
+.card ol,
+.lista-cartao {
+  list-style-position: outside;
+}
 mark {
   color: #970f16;
 }
@@ -80,4 +97,42 @@ mark {
   color: #fff;
   background-color: #a81b22;
   border-color: #a81b22;
+}
+.card-img-top {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px #0008;
+}
+video {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: 10%;
+  border-style: double;
+  border-color: #be1515;
+}
+.controles-midia {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  max-width: 1100px;
+  margin: 1rem auto;
+}
+.controles-midia audio,
+.controles-midia video {
+  flex: 1 1 0;
+  min-width: 0;
+}
+@media (max-width: 700px) {
+  .controles-midia {
+    flex-direction: column;
+  }
+  .controles-midia audio,
+  .controles-midia video {
+    flex: 0 0 auto;
+    width: 100%;
+  }
 }
