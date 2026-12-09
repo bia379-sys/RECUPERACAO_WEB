@@ -1,0 +1,54 @@
+```
+/* Exemplo de paleta baseada no tema Marvel (Complementar/Destaque) */
+body {
+  background-color: #121212; /* Cor 1: Fundo escuro */
+  color: #e0e0e0;            /* Cor 3: Texto claro */
+}
+
+h1, h2 {
+  color: #e50914;            /* Cor 4: Vermelho Marvel nos títulos */
+}
+
+.cartao {
+  background-color: #1f1f1f; /* Cor 2: Fundo secundário para blocos */
+}
+
+.btn-outline-primary:hover {
+  color: #fff;
+  background-color: #a81b22;
+  border-color: #a81b22;
+}
+.botao {
+  background: #236124;
+  color: white;
+  padding: 13px 26px;
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.botao:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 16px 22px -8px rgba(0, 0, 0, 0.35);
+}
+.botao:active {
+  transform: translateY(-2px) scale(0.97);
+}
+
+.foto {
+  position: relative;
+  overflow: hidden;
+  border-radius: 14px;
+}
+.foto figcaption {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 14px;
+  color: white;
+  background: #0F172A;
+  transform: translateY(100%);
+  transition: transform 0.3s ease;
+}
+.foto:hover figcaption {
+  transform: translateY(0);
+}
