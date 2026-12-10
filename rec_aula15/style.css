@@ -1,0 +1,63 @@
+@charset "UTF-8";
+
+/*Seletor de ID*/
+#titulo-principal {
+  background-color: darkgreen;
+  color: rgb(240, 236, 12);
+  text-align: center;
+  padding: 10px;
+}
+
+/*Seletor de Classe*/
+.subtitulo {
+  color: #e41a1a;
+  border-bottom: 2px solid darkgreen;
+}
+
+/*Alinhamento do texto */
+.texto-esquerda {
+  text-align: left;
+}
+
+.texto-centro {
+  text-align: center;
+}
+
+.texto-direita {
+  text-align: right;
+}
+
+/* Links */
+a {
+  color: darkred;
+  text-decoration: none;
+}
+
+a:visited {
+  color: rgb(177, 24, 169); /* Cor após o link ser visitado */
+}
+
+a:hover {
+  text-decoration: underline; /* Efeito ao passar o mouse */
+}
+
+a:focus {
+  outline: 2px solid black; /* Destaque ao selecionar via teclado */
+}
+
+/* 5. Pseudo-elementos ::before e ::after */
+.especial::before {
+  content: "★ ";
+  color: rgb(30, 141, 192);
+}
+
+.especial::after {
+  content: " ★";
+  color: gold;
+}
+
+/* 6. Seletor de filho direto */
+section > p {
+  color: darkblue;
+  font-weight: bold;
+}
