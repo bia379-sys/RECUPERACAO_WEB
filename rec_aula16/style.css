@@ -1,0 +1,75 @@
+@charset "UTF-8";
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #a97bc7;
+    color: #0d080e;
+    line-height: 1.6;
+}
+
+
+header {
+    background-color: #77072c;
+    color: #c67ada;
+    padding: 20px;
+    text-align: center;
+}
+
+header nav a {
+    color: #ebdaec;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+
+.container {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #e7c1e5;
+}
+
+/* Aplicação do Box Model nos blocos <article> */
+.cartao {
+    background-color: #843cc7;
+    /* Espaço interno entre o conteúdo e a borda */
+    padding: 20px;
+    /* Borda visual do elemento */
+    border: 2px solid #82078d;
+    /* Espaçamento externo entre os cartões */
+    margin-bottom: 20px;
+    /* Acabamento visual */
+    border-radius: 10px;
+    /* Sombra discreta */
+    box-shadow: 0 4px 10px rgba(245, 242, 242, 0.1);
+}
+
+.cartao h3 {
+    margin-bottom: 10px;
+    color: #f157f1;
+}
+
+/* Estilização do rodapé */
+footer {
+    background-color: rgb(216, 167, 226);
+    color: #c40d0d;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+p {
+    margin-bottom: 10px;
+    color: #f8f7f8;
+}
