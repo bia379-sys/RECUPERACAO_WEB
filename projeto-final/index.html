@@ -1,110 +1,161 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Radar Tech - notícias e guias sobre tecnologia.">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Radar Tech</title>
-  <link rel="icon" href="img/Marvel.jpg" type="image/jpeg">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="C:\Users\55469011879\OneDrive - SESISENAISP - Escolas\Nova pasta\RECUPERACAO_WEB\projeto-final\img\Marvel.jpg" type="image/jpeg">
+  <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-  <header class="cabecalho">
-    <div class="barra-superior">
-      <div class="marca">
-        <span class="marca-imagem" aria-hidden="true">✖</span>
-        <strong>Radar Tech</strong>
-      </div>
+  <header class="navbar">
+    <div class="container">
+      <a href="#" class="brand">
+        <img src="img/Marvel.jpg" alt="Logo Radar Tech" class="brand-icon">
+        <span>Radar Tech</span>
+      </a>
 
-      <nav class="menu-principal" aria-label="Navegação principal">
-        <a href="#">MENU</a>
+      <nav class="nav-links" aria-label="Navegação principal">
         <a href="index.html">Início</a>
-        <a href="#noticias">Notícias</a>
+        <a href="noticias.html">Notícias</a>
         <a href="#guias">Guias</a>
       </nav>
     </div>
   </header>
 
-  <main>
-    <section class="capa" aria-labelledby="titulo-capa">
-      <div class="capa-conteudo">
-        <span class="categoria">TÍTULO PRINCIPAL</span>
-        <h1 id="titulo-capa">Tecnologia que muda o dia a dia</h1>
-        <p>Entenda como a inteligência artificial já faz parte do trabalho, dos estudos e das ferramentas que você usa.</p>
-        <a class="botao" href="#noticias">Ler matéria de capa</a>
+  <main id="inicio">
+    <!-- Destaque principal -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Título principal</div>
+          <h1>Tecnologia que muda o dia a dia</h1>
+          <p>
+            Entenda como a inteligência artificial já faz parte do trabalho,
+            dos estudos e das ferramentas que você usa.
+          </p>
+          <a href="noticias.html" class="btn-primary">Ler matéria de capa</a>
+        </div>
+
+        <!-- Espaço para imagem principal -->
+        <div class="hero-media">
+          <img src="img/tonypodereso.gif" alt="Animação do Tony" width="600">
+    <p>Seu navegador não suporta vídeo.</p>
+  </video>
+
+        </div>
       </div>
     </section>
 
-    <section class="secao" id="noticias" aria-labelledby="titulo-noticias">
-      <header class="secao-cabecalho">
-        <h2 id="titulo-noticias">Últimas notícias</h2>
-        <p>O que está mudando no mundo da tecnologia.</p>
-      </header>
+    <!-- Últimas notícias -->
+    <section id="noticias" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Últimas notícias</h2>
+          <p>O que está mudando no mundo da tecnologia.</p>
+        </div>
 
-      <div class="grade-noticias">
-        <article class="cartao">
-          <span class="categoria">INTELIGÊNCIA ARTIFICIAL</span>
-          <h3>IA no trabalho</h3>
-          <p>Como assistentes digitais estão mudando tarefas e rotinas profissionais.</p>
-          <a href="#">Ler notícia</a>
-        </article>
+        <div class="news-grid">
+          <article class="news-card">
+            <!-- Espaço para imagem 1 -->
+            <div class="news-thumb">
+              <img src="img/ngstark.png" alt="Imagem da notícia IA no trabalho" />
+            </div>
+            <div class="card-body">
+              <span class="card-tag">Inteligência artificial</span>
+              <h3 class="card-title">IA no trabalho</h3>
+              <p class="card-text">
+                Como assistentes digitais estão mudando tarefas e rotinas profissionais.
+              </p>
+            </div>
+          </article>
 
-        <article class="cartao">
-          <span class="categoria">SEGURANÇA DIGITAL</span>
-          <h3>O fim das senhas?</h3>
-          <p>Entenda por que as chaves de acesso estão ganhando espaço.</p>
-          <a href="#">Ler notícia</a>
-        </article>
+          <article class="news-card">
+            <!-- Espaço para imagem 2 -->
+            <div class="news-thumb">
+              <img src="img/starkind.png" alt="Imagem da notícia O fim das senhas" />
+            </div>
+            <div class="card-body">
+              <span class="card-tag">Segurança digital</span>
+              <h3 class="card-title">O fim das senhas?</h3>
+              <p class="card-text">
+                Entenda por que as chaves de acesso estão ganhando espaço.
+              </p>
+            </div>
+          </article>
 
-        <article class="cartao">
-          <span class="categoria">DISPOSITIVOS</span>
-          <h3>Chips mais eficientes</h3>
-          <p>O que a nova geração de processadores pode mudar nos seus dispositivos.</p>
-          <a href="#">Ler notícia</a>
-        </article>
+          <article class="news-card">
+            <!-- Espaço para imagem 3 -->
+            <div class="news-thumb">
+              <img src="img/tecnotony.jpg" alt="Imagem da notícia Chips mais eficientes" />
+            </div>
+            <div class="card-body">
+              <span class="card-tag">Dispositivos</span>
+              <h3 class="card-title">Chips mais eficientes</h3>
+              <p class="card-text">
+                O que a nova geração de processadores pode mudar nos seus dispositivos.
+              </p>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
-    <section class="secao" id="guias" aria-labelledby="titulo-guias">
-      <header class="secao-cabecalho">
-        <h2 id="titulo-guias">Guias práticos</h2>
-        <p>Passo a passo para usar tecnologia com mais confiança.</p>
-      </header>
+    <!-- Guias práticos -->
+    <section id="guias" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Guias práticos</h2>
+          <p>Passo a passo para usar tecnologia com mais confiança.</p>
+        </div>
 
-      <div class="grade-guias">
-        <article class="cartao cartao-guia">
-          <span class="categoria">PROTEÇÃO DE CONTAS</span>
-          <h3>Ative a verificação em duas etapas</h3>
-          <p>Adicione uma camada extra de segurança às suas contas.</p>
-          <a href="#">Abrir guia</a>
-        </article>
+        <div class="guides-grid">
+          <article class="guide-card">
+            <!-- Espaço para imagem do guia 1 -->
+            <div class="guide-thumb">
+              <img src="img/jarvis.jpg" alt="Imagem do guia verificação em duas etapas" />
+            </div>
+            <div class="card-body">
+              <span class="card-tag">Proteção de contas</span>
+              <h3 class="card-title">Ative a verificação em duas etapas</h3>
+              <p class="card-text">
+                Adicione uma camada extra de segurança às suas contas.
+              </p>
+            </div>
+          </article>
 
-        <article class="cartao cartao-guia">
-          <span class="categoria">BACKUP E ARMAZENAMENTO</span>
-          <h3>Faça backup dos seus arquivos</h3>
-          <p>Proteja documentos e fotos com uma rotina simples.</p>
-          <a href="#">Abrir guia</a>
-        </article>
+          <article class="guide-card">
+            <!-- Espaço para imagem do guia 2 -->
+            <div class="guide-thumb">
+              <img src="img/tecsingtony.png" alt="Imagem do guia backup de arquivos" />
+            </div>
+            <div class="card-body">
+              <span class="card-tag">Backup e armazenamento</span>
+              <h3 class="card-title">Faça backup dos seus arquivos</h3>
+              <p class="card-text">
+                Proteja documentos e fotos com uma rotina simples.
+              </p>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer class="rodape">
-    <div class="rodape-conteudo">
+  <footer class="footer">
+    <div class="container">
       <div>
-        <h3>Radar Tech</h3>
-        <p>Notícias e guias para entender a tecnologia do dia a dia.</p>
+        <div class="footer-brand">Radar Tech</div>
+        <div class="footer-desc">
+          Notícias e guias para entender a tecnologia do dia a dia.
+        </div>
       </div>
 
-      <nav class="menu-rodape" aria-label="Links institucionais">
-        <a href="#">Sobre</a>
-        <a href="#">Contato</a>
-        <a href="#">Privacidade</a>
-      </nav>
-    </div>
-
-    <div class="copyright">
-      <small>© Radar Tech</small>
+      <div class="footer-links">
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+        <a href="#privacidade">Privacidade</a>
+      </div>
     </div>
   </footer>
 </body>
